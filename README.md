@@ -1,6 +1,6 @@
 # Etch Meta Box Labels
 
-Version 1.0.0 gives Meta Box Select and Select Advanced fields a label-and-value return format in Etch. A unit configured as `tbsp: Tablespoon` still saves `tbsp` in WordPress. Etch receives `label` as `Tablespoon` and `value` as `tbsp` at the original field path.
+The plugin gives Meta Box Select and Select Advanced fields a label-and-value return format in Etch. A unit configured as `tbsp: Tablespoon` still saves `tbsp` in WordPress. Etch receives `label` as `Tablespoon` and `value` as `tbsp` at the original field path.
 
 ## Assumptions
 
@@ -16,9 +16,9 @@ Version 1.0.0 gives Meta Box Select and Select Advanced fields a label-and-value
 
 ### Updates from GitHub
 
-Install 1.0.0 once using the release ZIP. Future stable releases appear in **Plugins → Installed Plugins** through the normal WordPress update check. WordPress reads the public `update.json` manifest from GitHub and downloads the matching release asset when an administrator applies an update or WordPress auto-updates are enabled. No GitHub account or token is needed. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
+Install the plugin using the release ZIP. Future stable releases appear in **Plugins → Installed Plugins** through the normal WordPress update check. WordPress reads the public `update.json` manifest from GitHub and downloads the matching release asset when an administrator applies an update or WordPress auto-updates are enabled. No GitHub account or token is needed. [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement)
 
-For maintainers, build the ZIP with the `etch-meta-box-labels/` directory at its root. Publish it as `etch-meta-box-labels.zip` under a numeric release tag such as `1.0.1`. After verifying the asset, update `update.json` on `main` with the matching version, download URL, and compatibility requirements.
+For maintainers, build the ZIP with the `etch-meta-box-labels/` directory at its root. Publish it as `etch-meta-box-labels.zip` under a numeric release tag such as `1.0.2`. After verifying the asset, update `update.json` on `main` with the matching version, download URL, and compatibility requirements.
 
 ### Upgrade from 0.3.x or earlier
 

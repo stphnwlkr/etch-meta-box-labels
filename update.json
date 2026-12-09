@@ -1,9 +1,9 @@
 {
   "name": "Etch Meta Box Labels",
   "slug": "etch-meta-box-labels",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "homepage": "https://github.com/stphnwlkr/etch-meta-box-labels",
-  "download_url": "https://github.com/stphnwlkr/etch-meta-box-labels/releases/download/1.0.0/etch-meta-box-labels.zip",
+  "download_url": "https://github.com/stphnwlkr/etch-meta-box-labels/releases/download/1.0.1/etch-meta-box-labels.zip",
   "requires": "7.0",
   "tested": "7.2",
   "requires_php": "8.3"

@@ -4,7 +4,7 @@ Tags: etch, meta box, dynamic data, custom fields
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -28,6 +28,11 @@ Requires Etch and Meta Box. Enable Meta Box Group for nested or cloneable field 
 WordPress checks the public GitHub-hosted update.json manifest for new plugin versions and downloads the matching GitHub release ZIP when an update is applied. The check sends a request to a fixed public URL and sends no recipe or field data. GitHub may log standard connection information. See https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement and https://docs.github.com/en/site-policy/github-terms/github-terms-of-service.
 
 == Changelog ==
+
+= 1.0.1 =
+* Reuses select option labels and object-specific field settings during a request.
+* Avoids rewriting unchanged data and protects against re-entrant formatting of the same object.
+* Preserves existing label and value pairs on repeated formatting passes.
 
 = 1.0.0 =
 * Exposes labels and values in Etch's original Meta Box data path.
